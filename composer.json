@@ -9,7 +9,7 @@
         "ext-iconv": "*",
         "doctrine/doctrine-bundle": "^2.19.4",
         "doctrine/doctrine-migrations-bundle": "^3.7.1",
-        "doctrine/orm": "^3.7.7",
+        "doctrine/orm": "^3.8.0",
         "easycorp/easyadmin-bundle": "^4.29.18",
         "itk-dev/openid-connect-bundle": "^4.2",
         "league/uri-components": "^7.10.1",
@@ -26,11 +26,11 @@
         "symfony/twig-bundle": "^7.4.21",
         "symfony/yaml": "^7.4.25",
         "symfonycasts/tailwind-bundle": "^0.11.1",
-        "twig/extra-bundle": "^2.12 || ^3.29",
-        "twig/twig": "^2.12 || ^3.30.0"
+        "twig/extra-bundle": "^2.12 || ^3.31",
+        "twig/twig": "^2.12 || ^3.31.1"
     },
     "require-dev": {
-        "ergebnis/composer-normalize": "^2.56.1",
+        "ergebnis/composer-normalize": "^2.59.0",
         "friendsofphp/php-cs-fixer": "^3.95.33",
         "hautelook/alice-bundle": "^2.17.3",
         "nelmio/cors-bundle": "^2.6.1",
@@ -38,7 +38,7 @@
         "symfony/maker-bundle": "^1.68",
         "symfony/stopwatch": "^7.4.25",
         "symfony/web-profiler-bundle": "^7.4.24",
-        "vincentlanglet/twig-cs-fixer": "^4.1.2"
+        "vincentlanglet/twig-cs-fixer": "^4.2.0"
     },
     "replace": {
         "symfony/polyfill-ctype": "*",
