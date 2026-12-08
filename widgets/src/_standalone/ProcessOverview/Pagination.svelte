@@ -34,13 +34,13 @@
 	class="flex items-center justify-between border-t border-neutral-400 dark:border-neutral-700 px-4 py-3"
 >
 	<div class="min-w-[200px] flex items-center text-sm dark:text-gray-300">
-		<span
-			>{t('Showing {from}–{to} of {total}', {
+		<span>
+			{t('Showing {from}–{to} of {total}', {
 				from: size * page - size + 1,
 				to: Math.min(size * page, total),
 				total
-			})}</span
-		>
+			})}
+		</span>
 	</div>
 	<div class="flex items-center space-x-2">
 		<PaginationButton
@@ -57,8 +57,10 @@
 					selected={page === index}
 					label={t('Go to page {page}', { page: index })}
 					id={String(index)}
-					changePage={() => changePage(index)}>{index}</PaginationButton
+					changePage={() => changePage(index)}
 				>
+					{index}
+				</PaginationButton>
 			{/each}
 		</div>
 

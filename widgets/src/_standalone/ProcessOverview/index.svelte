@@ -175,8 +175,9 @@
 				<h2>{title}</h2>
 				<span
 					class="ml-2 px-2 py-0.5 text-xs font-semibold rounded-full self-center bg-rose-700 text-white"
-					>{total ?? ''}</span
 				>
+					{total ?? ''}
+				</span>
 			</div>
 			<FilterByFailed
 				selectedFilter={selectedFilterFailedAt}
